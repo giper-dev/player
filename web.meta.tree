@@ -34,6 +34,8 @@
 	pack icon git \https://github.com/nin-jin/mol_icon.git
 \/mol/view
 	include \/mol/view/tree/test
+\/mol/file
+	include \mol/file/test
 \/giper/player
 	deploy \/giper/player/logo/logo.svg
 	deploy \/giper/player/logo/logo_512.png

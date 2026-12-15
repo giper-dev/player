@@ -148,6 +148,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$giper_web_frame",
     "$giper_web",
     "$mol_frame",
