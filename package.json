@@ -1,6 +1,6 @@
 {
   "name": "giper_player",
-  "version": "0.0.20261223144317",
+  "version": "0.0.20261224144318",
   "exports": {
     "node": {
       "import": "./node.mjs",
